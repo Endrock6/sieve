@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="sieve-firefox-1.0.0">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/dist/amo/sieve-firefox-1.0.0.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
