@@ -1,6 +1,5 @@
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
-
 # Sieve
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 A tiny Manifest V3 browser extension that mints a unique, traceable email alias for whatever site you're on.
 
